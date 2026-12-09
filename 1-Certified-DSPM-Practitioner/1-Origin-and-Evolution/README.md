@@ -6,7 +6,7 @@
 | # | Lesson | Tipe | Inti |
 |---|---|---|---|
 | 1 | [Origin and Evolution Content](#lesson-1) | Bacaan (13 section) | Origin → Purpose → Evolution; Assets-Risks-Controls; Data Risk Profiling; stakeholder data; 2 organisasi studi kasus |
-| 2 | Origin and Evolution Quiz | Online Quiz | ⏳ |
+| 2 | [Origin and Evolution Quiz](#lesson-2) | Online Quiz | 📝 Passed **100%** (passing 80%) |
 
 ## Ringkasan Satu Kalimat
 > Prinsip keamanan gak pernah berubah (lindungi aset bernilai sesuai risikonya). Yang berubah adalah **skala dan lokasi data**, jadi kontrolnya harus otomatis, berbasis risiko, dan diprioritaskan. Di situ posisi DSPM.
@@ -135,6 +135,12 @@ Intinya: **kontrol proporsional**, bukan semua kontrol ke semua data.
 <a id="lesson-2"></a>
 
 ## Lesson 2 — Origin and Evolution Quiz
-> ⏳ Belum dikerjakan. Skor & catatan soal yang tidak ada di materi akan ditambahkan di sini.
+> 📝 **Passed 100%** (passing grade 80%) · 2026-12-09
+
+### Exam Notes (istilah di quiz yang tidak ada di teks materi)
+| Istilah | Makna | Era / padanan |
+|---|---|---|
+| **Dry cave** | Menyimpan barang berharga (makanan, alat) di tempat tersembunyi & terlindung dari alam; hanya orang tertentu yang tahu | Era awal: *secrecy, location, trust* → cikal bakal klasifikasi & access control |
+| **Castle & moat** | Tembok + parit mengelilingi aset; masuk hanya lewat jembatan yang dijaga | Keamanan perimeter (firewall, VPN); lemah karena data sudah di luar "kastil" |
 
 [⬆ Kembali ke daftar lesson](#daftar-lesson)
