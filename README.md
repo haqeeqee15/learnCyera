@@ -13,7 +13,7 @@ Tiap sub-bab punya satu `README.md` berisi semua lesson-nya (dipisah divider), p
 | # | Sub-bab | Isi | Status |
 |---|---|---|---|
 | 0 | [Introduction](1-Certified-DSPM-Practitioner/0-Introduction/) | Introduction to the Certification (17 section bacaan) | ✅ bacaan |
-| 1 | [Module 1 — Origin and Evolution](1-Certified-DSPM-Practitioner/1-Origin-and-Evolution/) | Content + Quiz | ⏳ |
+| 1 | [Module 1 — Origin and Evolution](1-Certified-DSPM-Practitioner/1-Origin-and-Evolution/) | Content (13 section) + Quiz | ✅ bacaan · ⏳ quiz |
 | 2 | [Module 2 — DSPM and Data Lifecycle Management](1-Certified-DSPM-Practitioner/2-DSPM-and-Data-Lifecycle-Management/) | Content + Quiz | ⏳ |
 | 3 | [Now What](1-Certified-DSPM-Practitioner/3-Now-What/) | Congratulations! | ⏳ |
 
