@@ -14,12 +14,24 @@ Tiap sub-bab punya satu `README.md` berisi semua lesson-nya (dipisah divider), p
 |---|---|---|---|
 | 0 | [Introduction](1-Certified-DSPM-Practitioner/0-Introduction/) | Introduction to the Certification (17 section bacaan) | ✅ bacaan |
 | 1 | [Module 1 — Origin and Evolution](1-Certified-DSPM-Practitioner/1-Origin-and-Evolution/) | Content (13 section) + Quiz | ✅ bacaan · 📝 quiz 100% |
-| 2 | [Module 2 — DSPM and Data Lifecycle Management](1-Certified-DSPM-Practitioner/2-DSPM-and-Data-Lifecycle-Management/) | Content (29 section) + Quiz | ✅ bacaan · ⏳ quiz |
-| 3 | [Now What](1-Certified-DSPM-Practitioner/3-Now-What/) | Congratulations! | ⏳ |
+| 2 | [Module 2 — DSPM and Data Lifecycle Management](1-Certified-DSPM-Practitioner/2-DSPM-and-Data-Lifecycle-Management/) | Content (29 section) + Quiz | ✅ bacaan · ✅ quiz |
+| 3 | [Now What](1-Certified-DSPM-Practitioner/3-Now-What/) | Congratulations! | ✅ course **Completed** |
 
-### Berikutnya (rencana)
+### Bab 2 — Certified DSPM Architect (Practitioner Bridge)
 
-Menurut materi Intro, setelah Fundamentals ada jalur **Certified DSPM Architect**: modul 03 Discover & Classify, 04 Govern, 05 Protect & Control, 06 Monitor & Respond, 07 Destroy, 08 Establishing & Prioritizing Action Plans. Akan jadi bab baru kalau dilanjutkan.
+| # | Sub-bab | Isi | Status |
+|---|---|---|---|
+| 0 | [Welcome](2-Certified-DSPM-Architect-Practitioner-Bridge/0-Welcome/) | Welcome to the Certified DSPM Architect | ✅ bacaan |
+| 3 | [Module 3 — Discover and Classify](2-Certified-DSPM-Architect-Practitioner-Bridge/3-Discover-and-Classify/) | Content (43 section + video) + Quiz | ✅ bacaan · ⏳ quiz |
+| 4 | [Module 4 — Govern](2-Certified-DSPM-Architect-Practitioner-Bridge/4-Govern/) | Content + Quiz | ⏳ |
+| 5 | [Module 5 — Protect and Control](2-Certified-DSPM-Architect-Practitioner-Bridge/5-Protect-and-Control/) | Content + Quiz | ⏳ |
+| 6 | [Module 6 — Monitor and Respond](2-Certified-DSPM-Architect-Practitioner-Bridge/6-Monitor-and-Respond/) | Content + Quiz | ⏳ |
+| 7 | [Module 7 — Destroy](2-Certified-DSPM-Architect-Practitioner-Bridge/7-Destroy/) | Content + Quiz | ⏳ |
+| 8 | [Module 8 — Establishing and Prioritizing Action Plans](2-Certified-DSPM-Architect-Practitioner-Bridge/8-Establishing-and-Prioritizing-Action-Plans/) | Content + Quiz | ⏳ |
+| 9 | [Final Exam](2-Certified-DSPM-Architect-Practitioner-Bridge/9-Final-Exam/) | Certified DSPM Final Exam (1 jam 30 menit) | ⏳ |
+
+### Bab 3 — Certified DSPM Architect (rencana)
+Course penuh (19 item). Isinya kemungkinan besar Module 1–8 + exam yang sudah tercakup di Bab 1 + Bab 2; akan dicek ulang saat mulai.
 
 ## Legenda Status
 ✅ selesai · ⏳ belum · 📝 quiz/exam (skor dicatat di sini)
