@@ -6,7 +6,7 @@
 | # | Lesson | Tipe | Inti |
 |---|---|---|---|
 | 1 | [Discover and Classify Content](#lesson-1) | Bacaan 43 section + video 2:15 tanpa subtitle | Definisi discovery & classification, legacy vs AI, konteks bisnis, current/target level, actionable steps L1–L5 |
-| 2 | Discover and Classify Quiz | Online Quiz | ⏳ |
+| 2 | [Discover and Classify Quiz](#lesson-2) | Online Quiz | 📝 Passed **100%** (passing 80%) |
 
 ## Ringkasan Satu Kalimat
 > *You can't protect what you don't know exists*: discovery menjawab **di mana & apa** datanya, classification menjawab **seberapa sensitif & siapa yang boleh akses**, dan kematangannya naik dari inventaris manual (L1) ke klasifikasi AI yang dipakai seluruh bisnis (L5).
@@ -164,6 +164,6 @@ Manusia gua menaruh informasi paling penting **di dalam gua**, jauh dari ancaman
 <a id="lesson-2"></a>
 
 ## Lesson 2 — Discover and Classify Quiz
-> ⏳ Belum dikerjakan. Skor & catatan soal yang tidak ada di materi akan ditambahkan di sini.
+> 📝 **Passed 100%** (passing grade 80%) · 2026-12-10
 
 [⬆ Kembali ke daftar lesson](#daftar-lesson)

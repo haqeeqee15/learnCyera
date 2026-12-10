@@ -22,8 +22,8 @@ Tiap sub-bab punya satu `README.md` berisi semua lesson-nya (dipisah divider), p
 | # | Sub-bab | Isi | Status |
 |---|---|---|---|
 | 0 | [Welcome](2-Certified-DSPM-Architect-Practitioner-Bridge/0-Welcome/) | Welcome to the Certified DSPM Architect | ✅ bacaan |
-| 3 | [Module 3 — Discover and Classify](2-Certified-DSPM-Architect-Practitioner-Bridge/3-Discover-and-Classify/) | Content (43 section + video) + Quiz | ✅ bacaan · ⏳ quiz |
-| 4 | [Module 4 — Govern](2-Certified-DSPM-Architect-Practitioner-Bridge/4-Govern/) | Content + Quiz | ⏳ |
+| 3 | [Module 3 — Discover and Classify](2-Certified-DSPM-Architect-Practitioner-Bridge/3-Discover-and-Classify/) | Content (43 section + video) + Quiz | ✅ bacaan · 📝 quiz 100% |
+| 4 | [Module 4 — Govern](2-Certified-DSPM-Architect-Practitioner-Bridge/4-Govern/) | Content (38 section + video) + Quiz | ✅ bacaan · ⏳ quiz |
 | 5 | [Module 5 — Protect and Control](2-Certified-DSPM-Architect-Practitioner-Bridge/5-Protect-and-Control/) | Content + Quiz | ⏳ |
 | 6 | [Module 6 — Monitor and Respond](2-Certified-DSPM-Architect-Practitioner-Bridge/6-Monitor-and-Respond/) | Content + Quiz | ⏳ |
 | 7 | [Module 7 — Destroy](2-Certified-DSPM-Architect-Practitioner-Bridge/7-Destroy/) | Content + Quiz | ⏳ |
