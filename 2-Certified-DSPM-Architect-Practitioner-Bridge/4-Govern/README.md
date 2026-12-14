@@ -6,7 +6,7 @@
 | # | Lesson | Tipe | Inti |
 |---|---|---|---|
 | 1 | [Govern Content](#lesson-1) | Bacaan 38 section + video 1:43 tanpa subtitle | Data attack surface, 3 elemen eksposur, PPT governance, current/target level, actionable steps L1–L5 (vulnerability management → self-healing) |
-| 2 | Govern Quiz | Online Quiz | ⏳ |
+| 2 | [Govern Quiz](#lesson-2) | Online Quiz | 📝 Passed **100%** (passing 80%) |
 
 ## Ringkasan Satu Kalimat
 > Governance = mengubah **visibilitas** (hasil Discover & Classify) menjadi **aturan, kepemilikan, dan remediasi yang konsisten** untuk mengecilkan **data attack surface**, dari scan sporadis (L1) sampai remediasi prediktif yang *self-healing* (L5).
@@ -129,6 +129,6 @@ Manusia gua yang menjaga pintu gua bukan hanya mengontrol akses, tapi **menegakk
 <a id="lesson-2"></a>
 
 ## Lesson 2 — Govern Quiz
-> ⏳ Belum dikerjakan. Skor & catatan soal yang tidak ada di materi akan ditambahkan di sini.
+> 📝 **Passed 100%** (passing grade 80%)
 
 [⬆ Kembali ke daftar lesson](#daftar-lesson)

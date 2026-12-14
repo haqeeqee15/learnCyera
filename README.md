@@ -23,12 +23,12 @@ Tiap sub-bab punya satu `README.md` berisi semua lesson-nya (dipisah divider), p
 |---|---|---|---|
 | 0 | [Welcome](2-Certified-DSPM-Architect-Practitioner-Bridge/0-Welcome/) | Welcome to the Certified DSPM Architect | ✅ bacaan |
 | 3 | [Module 3 — Discover and Classify](2-Certified-DSPM-Architect-Practitioner-Bridge/3-Discover-and-Classify/) | Content (43 section + video) + Quiz | ✅ bacaan · 📝 quiz 100% |
-| 4 | [Module 4 — Govern](2-Certified-DSPM-Architect-Practitioner-Bridge/4-Govern/) | Content (38 section + video) + Quiz | ✅ bacaan · ⏳ quiz |
-| 5 | [Module 5 — Protect and Control](2-Certified-DSPM-Architect-Practitioner-Bridge/5-Protect-and-Control/) | Content + Quiz | ⏳ |
-| 6 | [Module 6 — Monitor and Respond](2-Certified-DSPM-Architect-Practitioner-Bridge/6-Monitor-and-Respond/) | Content + Quiz | ⏳ |
-| 7 | [Module 7 — Destroy](2-Certified-DSPM-Architect-Practitioner-Bridge/7-Destroy/) | Content + Quiz | ⏳ |
-| 8 | [Module 8 — Establishing and Prioritizing Action Plans](2-Certified-DSPM-Architect-Practitioner-Bridge/8-Establishing-and-Prioritizing-Action-Plans/) | Content + Quiz | ⏳ |
-| 9 | [Final Exam](2-Certified-DSPM-Architect-Practitioner-Bridge/9-Final-Exam/) | Certified DSPM Final Exam (1 jam 30 menit) | ⏳ |
+| 4 | [Module 4 — Govern](2-Certified-DSPM-Architect-Practitioner-Bridge/4-Govern/) | Content (38 section + video) + Quiz | ✅ bacaan · 📝 quiz 100% |
+| 5 | [Module 5 — Protect and Control](2-Certified-DSPM-Architect-Practitioner-Bridge/5-Protect-and-Control/) | Content (42 section) + Quiz | ✅ bacaan · 📝 quiz 100% |
+| 6 | [Module 6 — Monitor and Respond](2-Certified-DSPM-Architect-Practitioner-Bridge/6-Monitor-and-Respond/) | Content + Quiz | ⏳ catatan · 📝 quiz 100% |
+| 7 | [Module 7 — Destroy](2-Certified-DSPM-Architect-Practitioner-Bridge/7-Destroy/) | Content + Quiz | ⏳ catatan · 📝 quiz 100% |
+| 8 | [Module 8 — Establishing and Prioritizing Action Plans](2-Certified-DSPM-Architect-Practitioner-Bridge/8-Establishing-and-Prioritizing-Action-Plans/) | Content + Quiz | ⏳ catatan · 📝 quiz 100% |
+| 9 | [Final Exam](2-Certified-DSPM-Architect-Practitioner-Bridge/9-Final-Exam/) | Certified DSPM Final Exam (1 jam 30 menit) | 📝 **Passed 82%** (passing 80%) |
 
 ### Bab 3 — Certified DSPM Architect (rencana)
 Course penuh (19 item). Isinya kemungkinan besar Module 1–8 + exam yang sudah tercakup di Bab 1 + Bab 2; akan dicek ulang saat mulai.
