@@ -27,7 +27,7 @@ Tiap sub-bab punya satu `README.md` berisi semua lesson-nya (dipisah divider), p
 | 5 | [Module 5 — Protect and Control](2-Certified-DSPM-Architect-Practitioner-Bridge/5-Protect-and-Control/) | Content (42 section) + Quiz | ✅ bacaan · 📝 quiz 100% |
 | 6 | [Module 6 — Monitor and Respond](2-Certified-DSPM-Architect-Practitioner-Bridge/6-Monitor-and-Respond/) | Content (43 section) + Quiz | ✅ bacaan · 📝 quiz 100% |
 | 7 | [Module 7 — Destroy](2-Certified-DSPM-Architect-Practitioner-Bridge/7-Destroy/) | Content (39 section) + Quiz | ✅ bacaan · 📝 quiz 100% |
-| 8 | [Module 8 — Establishing and Prioritizing Action Plans](2-Certified-DSPM-Architect-Practitioner-Bridge/8-Establishing-and-Prioritizing-Action-Plans/) | Content + Quiz | ⏳ catatan · 📝 quiz 100% |
+| 8 | [Module 8 — Establishing and Prioritizing Action Plans](2-Certified-DSPM-Architect-Practitioner-Bridge/8-Establishing-and-Prioritizing-Action-Plans/) | Content (22 section) + Quiz | ✅ bacaan · 📝 quiz 100% |
 | 9 | [Final Exam](2-Certified-DSPM-Architect-Practitioner-Bridge/9-Final-Exam/) | Certified DSPM Final Exam (1 jam 30 menit) | 📝 **Passed 82%** (passing 80%) |
 
 ### Bab 3 — Certified DSPM Architect (rencana)
