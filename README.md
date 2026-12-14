@@ -6,6 +6,9 @@ Tiap sub-bab punya satu `README.md` berisi semua lesson-nya (dipisah divider), p
 
 > Sumber: https://certification.cyera.com · Materi milik Cyera; repo ini hanya catatan & ringkasan pribadi.
 
+## 📌 [Cheat Sheet](CHEATSHEET.md)
+Ringkasan semua modul, tabel actionable steps 5 komponen × 5 level, rumus target level, jebakan nama level, pasangan istilah yang sering tertukar, dan angka yang dikutip materi.
+
 ## Daftar Isi
 
 ### Bab 1 — Certified DSPM Practitioner
@@ -30,8 +33,8 @@ Tiap sub-bab punya satu `README.md` berisi semua lesson-nya (dipisah divider), p
 | 8 | [Module 8 — Establishing and Prioritizing Action Plans](2-Certified-DSPM-Architect-Practitioner-Bridge/8-Establishing-and-Prioritizing-Action-Plans/) | Content (22 section) + Quiz | ✅ bacaan · 📝 quiz 100% |
 | 9 | [Final Exam](2-Certified-DSPM-Architect-Practitioner-Bridge/9-Final-Exam/) | Certified DSPM Final Exam (1 jam 30 menit) | 📝 **Passed 82%** (passing 80%) |
 
-### Bab 3 — Certified DSPM Architect (rencana)
-Course penuh (19 item). Isinya kemungkinan besar Module 1–8 + exam yang sudah tercakup di Bab 1 + Bab 2; akan dicek ulang saat mulai.
+### Bab 3 — Certified DSPM Architect (course penuh, 19 item)
+Belum dicek. Kemungkinan besar Module 1–8 + exam yang sudah tercakup di Bab 1 + Bab 2.
 
 ## Legenda Status
 ✅ selesai · ⏳ belum · 📝 quiz/exam (skor dicatat di sini)
