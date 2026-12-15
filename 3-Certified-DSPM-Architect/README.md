@@ -14,7 +14,7 @@
 | Module 4 – Govern (38 section) | [Bab 2 › Module 4](../2-Certified-DSPM-Architect-Practitioner-Bridge/4-Govern/) | ⚠️ **2 section salah isi** (duplikat section lain); sisanya identik |
 | Module 5 – Protect and Control (42 section) | [Bab 2 › Module 5](../2-Certified-DSPM-Architect-Practitioner-Bridge/5-Protect-and-Control/) | ✅ **Identik** (42/42 fakta kunci; 0 section duplikat) |
 | Module 6 – Monitor and Respond (43 section) | [Bab 2 › Module 6](../2-Certified-DSPM-Architect-Practitioner-Bridge/6-Monitor-and-Respond/) | ✅ **Identik** (37/37 fakta kunci; duplikat lama tetap sama) |
-| Module 7 – Destroy | Bab 2 › Module 7 | ⏳ |
+| Module 7 – Destroy (39 section) | [Bab 2 › Module 7](../2-Certified-DSPM-Architect-Practitioner-Bridge/7-Destroy/) | ✅ **Identik** (38/38 fakta kunci; 0 duplikat) |
 | Module 8 – Action Plans | Bab 2 › Module 8 | ⏳ |
 | Final Exam (50 soal) | — | ⏳ |
 
@@ -63,3 +63,6 @@ Tidak ada. 42 section, total teks setara versi Bridge. 42 fakta kunci cocok (CIA
 ## Module 6 — perbedaan
 Tidak ada. 43 section, panjang teks setara versi Bridge. 37 fakta kunci cocok (SOC 2, *Hope is not a strategy*, Equifax 76 hari/147 juta, Marriott 500 juta/$23,8 juta, Colonial Pipeline, at rest/in motion/in use, DAM, IR lifecycle 4 fase, SIEM + DSPM, contoh 3+5+1 = 3.0, actionable steps L1–L5, SOAR, MTTD/MTTR, karantina phishing, continuous threat hunting, ROT).
 Satu pasangan section berisi teks sama (*Legacy Data Monitoring Methods* = *Legacy Incident Response Methods*), tetapi itu **sudah begitu di versi Bridge**, jadi bukan perbedaan.
+
+## Module 7 — perbedaan
+Tidak ada. 39 section, panjang teks setara versi Bridge. 38 fakta kunci cocok (ROT, Right to Be Forgotten, delete vs degauss/overwrite vs cryptographic erasure, SSD, **Identify → Flag → Verify → Destroy → Audit**, contoh CCPA & database yang tidak di-wipe, MedSecure L2 / BrightTech L1, 4+3+5 = 4.0, actionable steps L1–L5, KPI deletion success rate & time to securely dispose, contoh L5 BrightTech). Tidak ada section duplikat dan tidak ada istilah baru.
