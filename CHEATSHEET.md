@@ -169,4 +169,7 @@ Pola umum: **L1 = inventaris & manual · L2 = policy + owner + tool dasar · L3 
 ## 11. Exam Notes
 - Final Exam **82%** (batas 80%). Semua quiz modul 100%, jadi selisih kemungkinan di soal lintas modul / nama level / angka.
 - Istilah quiz yang tidak ada di teks: **dry cave** (era awal: secrecy/location/trust), **castle & moat** (keamanan perimeter).
+- **Course Certified DSPM Architect (gabungan) punya 2 error konten**, jadi materi ini hanya ada di catatan Bab 2:
+  - Module 4: pertanyaan PPT Govern (**peran GRC, training regulasi, executive sponsorship**, review policy) dan governance sebagai penghubung lifecycle.
+  - Module 8: **roadmap BrightTech** (Near: D&C/Govern/P&C L1→L2 · Mid: M&R/Destroy L1→L2 · Long: D&C/Govern/P&C → L3).
 - _(Tambahkan soal ujian lain di sini bila teringat.)_

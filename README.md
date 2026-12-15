@@ -34,7 +34,7 @@ Ringkasan semua modul, tabel actionable steps 5 komponen × 5 level, rumus targe
 | 9 | [Final Exam](2-Certified-DSPM-Architect-Practitioner-Bridge/9-Final-Exam/) | Certified DSPM Final Exam (1 jam 30 menit) | 📝 **Passed 82%** (passing 80%) |
 
 ### Bab 3 — [Certified DSPM Architect](3-Certified-DSPM-Architect/) (course penuh, 19 item)
-Isi sama dengan Bab 1 + Bab 2; dicatat dalam **mode diff** (hanya perbedaan). Intro ✅ · Module 1–8 ⏳ · Final Exam ⏳.
+Isi sama dengan Bab 1 + Bab 2; dicatat dalam **mode diff**. Hasil: tidak ada materi baru; **2 error konten** (Module 4 dan Module 8). Final Exam ⏳.
 
 ## Legenda Status
 ✅ selesai · ⏳ belum · 📝 quiz/exam (skor dicatat di sini)

@@ -15,7 +15,7 @@
 | Module 5 – Protect and Control (42 section) | [Bab 2 › Module 5](../2-Certified-DSPM-Architect-Practitioner-Bridge/5-Protect-and-Control/) | ✅ **Identik** (42/42 fakta kunci; 0 section duplikat) |
 | Module 6 – Monitor and Respond (43 section) | [Bab 2 › Module 6](../2-Certified-DSPM-Architect-Practitioner-Bridge/6-Monitor-and-Respond/) | ✅ **Identik** (37/37 fakta kunci; duplikat lama tetap sama) |
 | Module 7 – Destroy (39 section) | [Bab 2 › Module 7](../2-Certified-DSPM-Architect-Practitioner-Bridge/7-Destroy/) | ✅ **Identik** (38/38 fakta kunci; 0 duplikat) |
-| Module 8 – Action Plans | Bab 2 › Module 8 | ⏳ |
+| Module 8 – Action Plans (23 section) | [Bab 2 › Module 8](../2-Certified-DSPM-Architect-Practitioner-Bridge/8-Establishing-and-Prioritizing-Action-Plans/) | ⚠️ **Roadmap BrightTech hilang** (1 section tambahan berisi teks MedSecure, 1 section berisi duplikat) |
 | Final Exam (50 soal) | — | ⏳ |
 
 ---
@@ -66,3 +66,35 @@ Satu pasangan section berisi teks sama (*Legacy Data Monitoring Methods* = *Lega
 
 ## Module 7 — perbedaan
 Tidak ada. 39 section, panjang teks setara versi Bridge. 38 fakta kunci cocok (ROT, Right to Be Forgotten, delete vs degauss/overwrite vs cryptographic erasure, SSD, **Identify → Flag → Verify → Destroy → Audit**, contoh CCPA & database yang tidak di-wipe, MedSecure L2 / BrightTech L1, 4+3+5 = 4.0, actionable steps L1–L5, KPI deletion success rate & time to securely dispose, contoh L5 BrightTech). Tidak ada section duplikat dan tidak ada istilah baru.
+
+## Module 8 — perbedaan ⚠️ (error konten di versi Architect)
+Versi Architect punya **23 section** (Bridge: 22). Bagian contoh organisasi kacau:
+
+| # | Judul section (Architect) | Isinya | Seharusnya (versi Bridge) |
+|---|---|---|---|
+| 18 | DSPM Action Planning – MedSecure Health | ✅ Mapping MedSecure (L2 → target L4) | sama |
+| 19 | DSPM Action Plan with Goals – MedSecure Health | ✅ Roadmap MedSecure Near/Mid/Long | sama |
+| 20 | DSPM Action Planning – BrightTech Solutions *(section tambahan)* | ❌ Teks roadmap **MedSecure** (duplikat #19) | — tidak ada di Bridge |
+| 21 | DSPM Action Planning – BrightTech Solutions | ✅ Mapping BrightTech (L1 → target L3/L2) | sama |
+| 22 | DSPM Action Plan with Goals – BrightTech Solutions | ❌ Duplikat #21 (mapping lagi) | **Roadmap bertahap BrightTech** |
+
+**Yang hilang dari course Architect — roadmap BrightTech** (ambil dari [Bab 2 › Module 8](../2-Certified-DSPM-Architect-Practitioner-Bridge/8-Establishing-and-Prioritizing-Action-Plans/)):
+| Horizon | Rencana |
+|---|---|
+| Near (0–6 bln) | Discover & Classify, Govern, Protect & Control: **L1 → L2** (*early wins*: temukan data dulu sebelum policy & kontrol) |
+| Mid (6–12 bln) | Monitor & Respond, Destroy: **L1 → L2** |
+| Long (12–24 bln) | Discover & Classify, Govern, Protect & Control: **L2 → L3** (*circles back*) |
+
+Sisanya identik: statistik IBM 2023 79%, aturan Near-Term (angkat yang terendah, minimal L2), Mid minimal L3, Long 12–24 bln + executive buy-in, roadmap 5 fase (0–3 / 3–6 / 6–12 / 12–18 / 18–24), JIT di Mid-Term, MedSecure L2 → L4 dengan D&C dipercepat ke L4, Caveman → Spaceman. Tidak ada istilah baru.
+
+---
+
+## Kesimpulan mode diff
+| Bagian | Hasil |
+|---|---|
+| Intro | 99% sama (section "What You'll Learn" + redaksi kecil) |
+| Module 1, 2, 3, 5, 6, 7 | **Identik** |
+| Module 4 | ⚠️ 2 section salah isi → materi GRC/executive sponsorship & governance-in-lifecycle hilang |
+| Module 8 | ⚠️ Roadmap bertahap BrightTech hilang |
+
+**Tidak ada materi baru.** Course Architect = Practitioner + Bridge, dengan dua error konten. Untuk quiz/exam, catatan Bab 1–2 dan [CHEATSHEET](../CHEATSHEET.md) tetap jadi sumber yang lebih lengkap daripada course ini sendiri.
