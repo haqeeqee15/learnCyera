@@ -8,7 +8,7 @@
 | Bagian | Dibandingkan dengan | Hasil |
 |---|---|---|
 | Intro — Introduction to the Architect Certification (16 section) | [Bab 1 › Introduction](../1-Certified-DSPM-Practitioner/0-Introduction/) (17 section) | ✅ ~99% identik, 2 perbedaan (di bawah) |
-| Module 1 – Origin and Evolution | Bab 1 › Module 1 | ⏳ |
+| Module 1 – Origin and Evolution (13 section) | [Bab 1 › Module 1](../1-Certified-DSPM-Practitioner/1-Origin-and-Evolution/) | ✅ **Identik** (judul 13 section & teks sama, termasuk typo yang sama) |
 | Module 2 – DSPM and DLM | Bab 1 › Module 2 | ⏳ |
 | Module 3 – Discover and Classify | Bab 2 › Module 3 | ⏳ |
 | Module 4 – Govern | Bab 2 › Module 4 | ⏳ |
@@ -35,3 +35,6 @@
 2. **Redaksi kecil:** "181 zettabytes **by end of** 2025" (Practitioner: "by 2025"). Nama program "Certified DSPM **Architect**" menggantikan "DSPM **Fundamentals**".
 
 Sisanya (author & kontributor, 6 tantangan, 5 pertanyaan kritis, statistik talent gap, CIA → privacy/trust/competitive advantage, 3 tools, CPE/badge, navigasi) **sama kata per kata**.
+
+## Module 1 — perbedaan
+Tidak ada. Ke-13 section (Why Start at the Beginning, Timeless Principles, Essence of Security, Scale of the Challenge, Not All Data is Created Equal, Barrier to Business Enabler, Governance for Survival, I.T. Takes A Village, Caveman Chaos, dua organisasi contoh) sama kata per kata dengan versi Practitioner. Bahkan inkonsistensi lamanya tetap ada (MedSecure HIPAA+HITECH vs HIPAA+CCPA; "Priority Planning Table").
