@@ -13,7 +13,7 @@
 | Module 3 – Discover and Classify (43 section) | [Bab 2 › Module 3](../2-Certified-DSPM-Architect-Practitioner-Bridge/3-Discover-and-Classify/) | ✅ **Identik** — diff kata per kata 660 baris (section 1–31): 0 perbedaan; section 32–43: 16/16 fakta cocok |
 | Module 4 – Govern (38 section) | [Bab 2 › Module 4](../2-Certified-DSPM-Architect-Practitioner-Bridge/4-Govern/) | ⚠️ **2 section salah isi** (duplikat section lain); sisanya identik |
 | Module 5 – Protect and Control (42 section) | [Bab 2 › Module 5](../2-Certified-DSPM-Architect-Practitioner-Bridge/5-Protect-and-Control/) | ✅ **Identik** (42/42 fakta kunci; 0 section duplikat) |
-| Module 6 – Monitor and Respond | Bab 2 › Module 6 | ⏳ |
+| Module 6 – Monitor and Respond (43 section) | [Bab 2 › Module 6](../2-Certified-DSPM-Architect-Practitioner-Bridge/6-Monitor-and-Respond/) | ✅ **Identik** (37/37 fakta kunci; duplikat lama tetap sama) |
 | Module 7 – Destroy | Bab 2 › Module 7 | ⏳ |
 | Module 8 – Action Plans | Bab 2 › Module 8 | ⏳ |
 | Final Exam (50 soal) | — | ⏳ |
@@ -59,3 +59,7 @@ Sisanya (attack surface, current/target level, MedSecure L2→L4, BrightTech 3+3
 
 ## Module 5 — perbedaan
 Tidak ada. 42 section, total teks setara versi Bridge. 42 fakta kunci cocok (CIA, encryption/tokenization/masking/anonymization, RBAC vs ABAC, threat matrix, JIT, Zero Trust contextual DLP, contoh 4+3+5 = 4.0, actionable steps L1–L5, PAM, adaptive MFA, 20% request elevated, JIT 1 jam, akses jam 3 pagi). Mulai modul ini juga dicek otomatis: **tidak ada section yang isinya duplikat** (jenis error yang ditemukan di Module 4).
+
+## Module 6 — perbedaan
+Tidak ada. 43 section, panjang teks setara versi Bridge. 37 fakta kunci cocok (SOC 2, *Hope is not a strategy*, Equifax 76 hari/147 juta, Marriott 500 juta/$23,8 juta, Colonial Pipeline, at rest/in motion/in use, DAM, IR lifecycle 4 fase, SIEM + DSPM, contoh 3+5+1 = 3.0, actionable steps L1–L5, SOAR, MTTD/MTTR, karantina phishing, continuous threat hunting, ROT).
+Satu pasangan section berisi teks sama (*Legacy Data Monitoring Methods* = *Legacy Incident Response Methods*), tetapi itu **sudah begitu di versi Bridge**, jadi bukan perbedaan.
