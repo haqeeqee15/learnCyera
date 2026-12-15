@@ -10,7 +10,7 @@
 | Intro — Introduction to the Architect Certification (16 section) | [Bab 1 › Introduction](../1-Certified-DSPM-Practitioner/0-Introduction/) (17 section) | ✅ ~99% identik, 2 perbedaan (di bawah) |
 | Module 1 – Origin and Evolution (13 section) | [Bab 1 › Module 1](../1-Certified-DSPM-Practitioner/1-Origin-and-Evolution/) | ✅ **Identik** (judul 13 section & teks sama, termasuk typo yang sama) |
 | Module 2 – DSPM and DLM (29 section) | [Bab 1 › Module 2](../1-Certified-DSPM-Practitioner/2-DSPM-and-Data-Lifecycle-Management/) | ✅ **Identik** (judul sama; 36/36 fakta kunci cocok; tanpa istilah baru) |
-| Module 3 – Discover and Classify | Bab 2 › Module 3 | ⏳ |
+| Module 3 – Discover and Classify (43 section) | [Bab 2 › Module 3](../2-Certified-DSPM-Architect-Practitioner-Bridge/3-Discover-and-Classify/) | ✅ **Identik** — diff kata per kata 660 baris (section 1–31): 0 perbedaan; section 32–43: 16/16 fakta cocok |
 | Module 4 – Govern | Bab 2 › Module 4 | ⏳ |
 | Module 5 – Protect and Control | Bab 2 › Module 5 | ⏳ |
 | Module 6 – Monitor and Respond | Bab 2 › Module 6 | ⏳ |
@@ -41,3 +41,6 @@ Tidak ada. Ke-13 section (Why Start at the Beginning, Timeless Principles, Essen
 
 ## Module 2 — perbedaan
 Tidak ada. Judul ke-29 section sama, dan pengecekan 36 fakta kunci (3 model deployment, 5 outcome lifecycle, nama level versi teks & CMMI, tabel skor 1.0–5.0, contoh 5+3+5 = 4.33, MedSecure L2→L4, BrightTech L1→L2, roadmap 0–6 / 6–12 / 1–2 th, denda $500.000, retensi 7 tahun, RMS labels, *not meant to be prescriptive*) semuanya cocok. Tidak ada istilah baru (GenAI, LLM, EU AI Act, DORA, NIS2).
+
+## Module 3 — perbedaan
+Tidak ada. Ini perbandingan paling ketat: teks asli versi Bridge masih tersimpan, jadi section 1–31 dibandingkan **baris per baris (660 baris, 0 perbedaan)**. Section 32–43 (contoh L3 BrightTech, KPI L4, L5 democratize, closing) dicek lewat 16 fakta kunci: semua cocok. Tidak ada istilah baru.
