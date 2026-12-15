@@ -12,7 +12,7 @@
 | Module 2 – DSPM and DLM (29 section) | [Bab 1 › Module 2](../1-Certified-DSPM-Practitioner/2-DSPM-and-Data-Lifecycle-Management/) | ✅ **Identik** (judul sama; 36/36 fakta kunci cocok; tanpa istilah baru) |
 | Module 3 – Discover and Classify (43 section) | [Bab 2 › Module 3](../2-Certified-DSPM-Architect-Practitioner-Bridge/3-Discover-and-Classify/) | ✅ **Identik** — diff kata per kata 660 baris (section 1–31): 0 perbedaan; section 32–43: 16/16 fakta cocok |
 | Module 4 – Govern (38 section) | [Bab 2 › Module 4](../2-Certified-DSPM-Architect-Practitioner-Bridge/4-Govern/) | ⚠️ **2 section salah isi** (duplikat section lain); sisanya identik |
-| Module 5 – Protect and Control | Bab 2 › Module 5 | ⏳ |
+| Module 5 – Protect and Control (42 section) | [Bab 2 › Module 5](../2-Certified-DSPM-Architect-Practitioner-Bridge/5-Protect-and-Control/) | ✅ **Identik** (42/42 fakta kunci; 0 section duplikat) |
 | Module 6 – Monitor and Respond | Bab 2 › Module 6 | ⏳ |
 | Module 7 – Destroy | Bab 2 › Module 7 | ⏳ |
 | Module 8 – Action Plans | Bab 2 › Module 8 | ⏳ |
@@ -56,3 +56,6 @@ Judul 38 section sama, total teks ±800 karakter lebih pendek dari versi Bridge.
 **Dampak untuk belajar/ujian:** materi yang hilang tetap ada di [catatan Bab 2 › Module 4](../2-Certified-DSPM-Architect-Practitioner-Bridge/4-Govern/) (bagian *Governance dalam lifecycle* dan *People, Process, Technology — Govern*). Kalau quiz/exam menanyakan GRC atau executive sponsorship, sumbernya dari sana, bukan dari course Architect.
 
 Sisanya (attack surface, current/target level, MedSecure L2→L4, BrightTech 3+3+3 → L3, actionable steps L1–L5, MTTR 20→5 hari, GitHub Actions, self-healing, Cave Governor) identik. Tidak ada istilah baru.
+
+## Module 5 — perbedaan
+Tidak ada. 42 section, total teks setara versi Bridge. 42 fakta kunci cocok (CIA, encryption/tokenization/masking/anonymization, RBAC vs ABAC, threat matrix, JIT, Zero Trust contextual DLP, contoh 4+3+5 = 4.0, actionable steps L1–L5, PAM, adaptive MFA, 20% request elevated, JIT 1 jam, akses jam 3 pagi). Mulai modul ini juga dicek otomatis: **tidak ada section yang isinya duplikat** (jenis error yang ditemukan di Module 4).
