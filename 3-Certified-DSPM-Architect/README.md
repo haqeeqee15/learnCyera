@@ -9,7 +9,7 @@
 |---|---|---|
 | Intro — Introduction to the Architect Certification (16 section) | [Bab 1 › Introduction](../1-Certified-DSPM-Practitioner/0-Introduction/) (17 section) | ✅ ~99% identik, 2 perbedaan (di bawah) |
 | Module 1 – Origin and Evolution (13 section) | [Bab 1 › Module 1](../1-Certified-DSPM-Practitioner/1-Origin-and-Evolution/) | ✅ **Identik** (judul 13 section & teks sama, termasuk typo yang sama) |
-| Module 2 – DSPM and DLM | Bab 1 › Module 2 | ⏳ |
+| Module 2 – DSPM and DLM (29 section) | [Bab 1 › Module 2](../1-Certified-DSPM-Practitioner/2-DSPM-and-Data-Lifecycle-Management/) | ✅ **Identik** (judul sama; 36/36 fakta kunci cocok; tanpa istilah baru) |
 | Module 3 – Discover and Classify | Bab 2 › Module 3 | ⏳ |
 | Module 4 – Govern | Bab 2 › Module 4 | ⏳ |
 | Module 5 – Protect and Control | Bab 2 › Module 5 | ⏳ |
@@ -38,3 +38,6 @@ Sisanya (author & kontributor, 6 tantangan, 5 pertanyaan kritis, statistik talen
 
 ## Module 1 — perbedaan
 Tidak ada. Ke-13 section (Why Start at the Beginning, Timeless Principles, Essence of Security, Scale of the Challenge, Not All Data is Created Equal, Barrier to Business Enabler, Governance for Survival, I.T. Takes A Village, Caveman Chaos, dua organisasi contoh) sama kata per kata dengan versi Practitioner. Bahkan inkonsistensi lamanya tetap ada (MedSecure HIPAA+HITECH vs HIPAA+CCPA; "Priority Planning Table").
+
+## Module 2 — perbedaan
+Tidak ada. Judul ke-29 section sama, dan pengecekan 36 fakta kunci (3 model deployment, 5 outcome lifecycle, nama level versi teks & CMMI, tabel skor 1.0–5.0, contoh 5+3+5 = 4.33, MedSecure L2→L4, BrightTech L1→L2, roadmap 0–6 / 6–12 / 1–2 th, denda $500.000, retensi 7 tahun, RMS labels, *not meant to be prescriptive*) semuanya cocok. Tidak ada istilah baru (GenAI, LLM, EU AI Act, DORA, NIS2).
