@@ -1,0 +1,37 @@
+# Bab 3 — Certified DSPM Architect (course penuh, 19 item)
+
+> Course gabungan: Intro → Module 1–8 (content + quiz) → **Certified DSPM Final Exam (50 soal, 1 jam 30 menit)** → Congratulations. Tenggat portal: 22 Des 2026.
+>
+> **Mode diff:** isi course ini sama dengan [Bab 1 (Practitioner)](../1-Certified-DSPM-Practitioner/) + [Bab 2 (Bridge)](../2-Certified-DSPM-Architect-Practitioner-Bridge/). File ini **hanya mencatat perbedaannya**. Untuk materi lengkap, pakai catatan Bab 1–2 dan [CHEATSHEET](../CHEATSHEET.md).
+
+## Status diff
+| Bagian | Dibandingkan dengan | Hasil |
+|---|---|---|
+| Intro — Introduction to the Architect Certification (16 section) | [Bab 1 › Introduction](../1-Certified-DSPM-Practitioner/0-Introduction/) (17 section) | ✅ ~99% identik, 2 perbedaan (di bawah) |
+| Module 1 – Origin and Evolution | Bab 1 › Module 1 | ⏳ |
+| Module 2 – DSPM and DLM | Bab 1 › Module 2 | ⏳ |
+| Module 3 – Discover and Classify | Bab 2 › Module 3 | ⏳ |
+| Module 4 – Govern | Bab 2 › Module 4 | ⏳ |
+| Module 5 – Protect and Control | Bab 2 › Module 5 | ⏳ |
+| Module 6 – Monitor and Respond | Bab 2 › Module 6 | ⏳ |
+| Module 7 – Destroy | Bab 2 › Module 7 | ⏳ |
+| Module 8 – Action Plans | Bab 2 › Module 8 | ⏳ |
+| Final Exam (50 soal) | — | ⏳ |
+
+---
+
+## Intro — perbedaan
+1. **Struktur:** section *Learning the Fundamentals* dan *Before You Can Architect* (yang menjelaskan jalur Fundamentals 2 modul + 6 modul bridging) **diganti satu section "What You'll Learn"** yang langsung mendaftar 8 modul:
+   | # | Modul | Fokus (kalimat materi, diringkas) |
+   |---|---|---|
+   | 1 | Origin & Evolution | Sejarah & prinsip data security |
+   | 2 | DSPM & Data Lifecycle | Bagaimana tool modern melindungi data di tiap tahap |
+   | 3 | Discover & Classify | Identifikasi & kategorisasi data sensitif |
+   | 4 | Govern | Risk management, compliance, policy enforcement |
+   | 5 | Protect & Control | Least-privilege access & kontrol keamanan |
+   | 6 | Monitor & Respond | Monitoring & deteksi ancaman berbasis AI |
+   | 7 | Destroy | Penghapusan data & minimisasi risiko |
+   | 8 | Establishing & Prioritizing Action Plans | Selaraskan security dengan bisnis, roadmap jangka panjang |
+2. **Redaksi kecil:** "181 zettabytes **by end of** 2025" (Practitioner: "by 2025"). Nama program "Certified DSPM **Architect**" menggantikan "DSPM **Fundamentals**".
+
+Sisanya (author & kontributor, 6 tantangan, 5 pertanyaan kritis, statistik talent gap, CIA → privacy/trust/competitive advantage, 3 tools, CPE/badge, navigasi) **sama kata per kata**.

@@ -33,8 +33,8 @@ Ringkasan semua modul, tabel actionable steps 5 komponen × 5 level, rumus targe
 | 8 | [Module 8 — Establishing and Prioritizing Action Plans](2-Certified-DSPM-Architect-Practitioner-Bridge/8-Establishing-and-Prioritizing-Action-Plans/) | Content (22 section) + Quiz | ✅ bacaan · 📝 quiz 100% |
 | 9 | [Final Exam](2-Certified-DSPM-Architect-Practitioner-Bridge/9-Final-Exam/) | Certified DSPM Final Exam (1 jam 30 menit) | 📝 **Passed 82%** (passing 80%) |
 
-### Bab 3 — Certified DSPM Architect (course penuh, 19 item)
-Belum dicek. Kemungkinan besar Module 1–8 + exam yang sudah tercakup di Bab 1 + Bab 2.
+### Bab 3 — [Certified DSPM Architect](3-Certified-DSPM-Architect/) (course penuh, 19 item)
+Isi sama dengan Bab 1 + Bab 2; dicatat dalam **mode diff** (hanya perbedaan). Intro ✅ · Module 1–8 ⏳ · Final Exam ⏳.
 
 ## Legenda Status
 ✅ selesai · ⏳ belum · 📝 quiz/exam (skor dicatat di sini)
