@@ -11,7 +11,7 @@
 | Module 1 – Origin and Evolution (13 section) | [Bab 1 › Module 1](../1-Certified-DSPM-Practitioner/1-Origin-and-Evolution/) | ✅ **Identik** (judul 13 section & teks sama, termasuk typo yang sama) |
 | Module 2 – DSPM and DLM (29 section) | [Bab 1 › Module 2](../1-Certified-DSPM-Practitioner/2-DSPM-and-Data-Lifecycle-Management/) | ✅ **Identik** (judul sama; 36/36 fakta kunci cocok; tanpa istilah baru) |
 | Module 3 – Discover and Classify (43 section) | [Bab 2 › Module 3](../2-Certified-DSPM-Architect-Practitioner-Bridge/3-Discover-and-Classify/) | ✅ **Identik** — diff kata per kata 660 baris (section 1–31): 0 perbedaan; section 32–43: 16/16 fakta cocok |
-| Module 4 – Govern | Bab 2 › Module 4 | ⏳ |
+| Module 4 – Govern (38 section) | [Bab 2 › Module 4](../2-Certified-DSPM-Architect-Practitioner-Bridge/4-Govern/) | ⚠️ **2 section salah isi** (duplikat section lain); sisanya identik |
 | Module 5 – Protect and Control | Bab 2 › Module 5 | ⏳ |
 | Module 6 – Monitor and Respond | Bab 2 › Module 6 | ⏳ |
 | Module 7 – Destroy | Bab 2 › Module 7 | ⏳ |
@@ -44,3 +44,15 @@ Tidak ada. Judul ke-29 section sama, dan pengecekan 36 fakta kunci (3 model depl
 
 ## Module 3 — perbedaan
 Tidak ada. Ini perbandingan paling ketat: teks asli versi Bridge masih tersimpan, jadi section 1–31 dibandingkan **baris per baris (660 baris, 0 perbedaan)**. Section 32–43 (contoh L3 BrightTech, KPI L4, L5 democratize, closing) dicek lewat 16 fakta kunci: semua cocok. Tidak ada istilah baru.
+
+## Module 4 — perbedaan ⚠️ (error konten di versi Architect)
+Judul 38 section sama, total teks ±800 karakter lebih pendek dari versi Bridge. Penyebabnya **dua section berisi teks section lain**:
+
+| Section (versi Architect) | Isinya sekarang | Yang hilang (ada di versi Bridge) |
+|---|---|---|
+| **What is Data Governance** | Duplikat **Opening Thought – Govern** (suku tanpa aturan, RBAC, audit trail) | Governance sebagai penghubung discovery–protection–monitoring–destruction di lifecycle; DSPM "menghidupkan" governance dengan otomasi; kepatuhan **GDPR, HIPAA, Australian Privacy Act, CCPA** |
+| **People, Process and Technology: Govern** | Duplikat **Understanding the Data Attack Surface Elements** (overexposed storage, unused accounts, misconfigured permissions) | Pertanyaan PPT: peran **GRC** jelas? training regulasi? **executive sponsorship**? policy formal & konsisten? proses review policy? tools real-time, terintegrasi, otomatis? |
+
+**Dampak untuk belajar/ujian:** materi yang hilang tetap ada di [catatan Bab 2 › Module 4](../2-Certified-DSPM-Architect-Practitioner-Bridge/4-Govern/) (bagian *Governance dalam lifecycle* dan *People, Process, Technology — Govern*). Kalau quiz/exam menanyakan GRC atau executive sponsorship, sumbernya dari sana, bukan dari course Architect.
+
+Sisanya (attack surface, current/target level, MedSecure L2→L4, BrightTech 3+3+3 → L3, actionable steps L1–L5, MTTR 20→5 hari, GitHub Actions, self-healing, Cave Governor) identik. Tidak ada istilah baru.
