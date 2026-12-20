@@ -36,5 +36,17 @@ Ringkasan semua modul, tabel actionable steps 5 komponen × 5 level, rumus targe
 ### Bab 3 — [Certified DSPM Architect](3-Certified-DSPM-Architect/) (course penuh, 19 item)
 Isi sama dengan Bab 1 + Bab 2; dicatat dalam **mode diff**. Hasil: tidak ada materi baru; **2 error konten** (Module 4 dan Module 8). Semua quiz 100% · Final Exam: 78% → **Passed 82%**.
 
+### Bab 4 — Certified AI Security Practitioner
+
+| # | Sub-bab | Isi | Status |
+|---|---|---|---|
+| 0 | [Module 0 — Introduction](4-Certified-AI-Security-Practitioner/0-Introduction/) | Introduction to the Certification (16 section) | ✅ bacaan |
+| 1 | [Module 1 — Origin and Taxonomy](4-Certified-AI-Security-Practitioner/1-Origin-and-Taxonomy/) | Content + Quiz | ⏳ |
+| 2 | [Module 2 — Common AI Adoption Paths, Risks and Controls](4-Certified-AI-Security-Practitioner/2-Common-AI-Adoption-Paths/) | Content + Quiz | ⏳ |
+| 3 | [Module 3 — Security for AI Journey](4-Certified-AI-Security-Practitioner/3-Security-for-AI-Journey/) | Content + Quiz | ⏳ |
+| 4 | [Module 4 — Security for AI Maturity Modeling](4-Certified-AI-Security-Practitioner/4-Security-for-AI-Maturity-Modeling/) | Content + Quiz | ⏳ |
+| 5 | [Module 5 — Establishing and Prioritizing Action Plans](4-Certified-AI-Security-Practitioner/5-Establishing-and-Prioritizing-Action-Plans/) | Content | ⏳ |
+| 6 | [Final Exam](4-Certified-AI-Security-Practitioner/6-Final-Exam/) | Certified Security for AI Fundamentals Final Exam | ⏳ |
+
 ## Legenda Status
 ✅ selesai · ⏳ belum · 📝 quiz/exam (skor dicatat di sini)
