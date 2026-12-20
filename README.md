@@ -41,7 +41,7 @@ Isi sama dengan Bab 1 + Bab 2; dicatat dalam **mode diff**. Hasil: tidak ada mat
 | # | Sub-bab | Isi | Status |
 |---|---|---|---|
 | 0 | [Module 0 — Introduction](4-Certified-AI-Security-Practitioner/0-Introduction/) | Introduction to the Certification (16 section) | ✅ bacaan |
-| 1 | [Module 1 — Origin and Taxonomy](4-Certified-AI-Security-Practitioner/1-Origin-and-Taxonomy/) | Content + Quiz | ⏳ |
+| 1 | [Module 1 — Origin and Taxonomy](4-Certified-AI-Security-Practitioner/1-Origin-and-Taxonomy/) | Content (30 section) + Quiz | ✅ bacaan · ⏳ quiz |
 | 2 | [Module 2 — Common AI Adoption Paths, Risks and Controls](4-Certified-AI-Security-Practitioner/2-Common-AI-Adoption-Paths/) | Content + Quiz | ⏳ |
 | 3 | [Module 3 — Security for AI Journey](4-Certified-AI-Security-Practitioner/3-Security-for-AI-Journey/) | Content + Quiz | ⏳ |
 | 4 | [Module 4 — Security for AI Maturity Modeling](4-Certified-AI-Security-Practitioner/4-Security-for-AI-Maturity-Modeling/) | Content + Quiz | ⏳ |
