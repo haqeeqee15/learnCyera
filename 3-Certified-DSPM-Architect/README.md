@@ -16,7 +16,7 @@
 | Module 6 – Monitor and Respond (43 section) | [Bab 2 › Module 6](../2-Certified-DSPM-Architect-Practitioner-Bridge/6-Monitor-and-Respond/) | ✅ **Identik** (37/37 fakta kunci; duplikat lama tetap sama) |
 | Module 7 – Destroy (39 section) | [Bab 2 › Module 7](../2-Certified-DSPM-Architect-Practitioner-Bridge/7-Destroy/) | ✅ **Identik** (38/38 fakta kunci; 0 duplikat) |
 | Module 8 – Action Plans (23 section) | [Bab 2 › Module 8](../2-Certified-DSPM-Architect-Practitioner-Bridge/8-Establishing-and-Prioritizing-Action-Plans/) | ⚠️ **Roadmap BrightTech hilang** (1 section tambahan berisi teks MedSecure, 1 section berisi duplikat) |
-| Final Exam (50 soal) | — | ⏳ |
+| Final Exam (50 soal) | — | 📝 Percobaan 1: **Failed 78%** · Percobaan 2: **Passed 82%** (passing 80%) |
 
 ---
 
