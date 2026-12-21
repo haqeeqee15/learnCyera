@@ -6,7 +6,7 @@
 | # | Lesson | Tipe | Inti |
 |---|---|---|---|
 | 1 | [Module 1: Origin and Taxonomy](#lesson-1) | Bacaan (30 section) | Kenapa AI, sejarah AI, istilah kunci, **anatomi "robot"** (brain, agent, backpack, skeleton, nervous system), alur deterministik → probabilistik → agentic, data loop, peran tim, 2 studi kasus |
-| 2 | Module 1 Quiz \| Origin and Taxonomy | Online Quiz | ⏳ |
+| 2 | [Module 1 Quiz \| Origin and Taxonomy](#lesson-2) | Online Quiz | 📝 Passed **100%** (passing 80%) |
 
 ## Ringkasan Satu Kalimat
 > Sistem AI bukan cuma model: ia adalah **robot** dengan **otak** (foundation model + inference), **mata/telinga/mulut** (agent), **ransel pengetahuan** (RAG/grounding), **kerangka** (AI service), dan **saraf + tangan** (MCP + tools); risikonya tersebar di seluruh rantai itu, dan karena perilakunya **probabilistik**, security harus **shift left**.
@@ -174,6 +174,6 @@ Contoh kegagalan: GPT dilatih PII → bocor; GitHub Copilot → kode tidak aman/
 <a id="lesson-2"></a>
 
 ## Lesson 2 — Module 1 Quiz | Origin and Taxonomy
-> ⏳ Belum dikerjakan. Skor & catatan soal yang tidak ada di materi akan ditambahkan di sini.
+> 📝 **Passed 100%** (passing grade 80%)
 
 [⬆ Kembali ke daftar lesson](#daftar-lesson)
